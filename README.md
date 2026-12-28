@@ -1,8 +1,8 @@
 # Predicted Stocks — jephanz
 
-![make.fun](https://make.fun/badge/predicted-stocks-week-01.svg)
-![rank](https://make.fun/badge/predicted-stocks-week-01/jephanz/predicted-stocks-jephanz-20261228/rank.svg)
-![reward](https://make.fun/badge/predicted-stocks-week-01/jephanz/predicted-stocks-jephanz-20261228/reward.svg)
+[![make.fun](https://make.fun/badge/predicted-stocks-week-01.svg)](https://make.fun/bounty/predicted-stocks-week-01)
+[![rank](https://make.fun/badge/predicted-stocks-week-01/jephanz/predicted-stocks-jephanz-20261228/rank.svg)](https://make.fun/bounty/predicted-stocks-week-01)
+[![reward](https://make.fun/badge/predicted-stocks-week-01/jephanz/predicted-stocks-jephanz-20261228/reward.svg)](https://make.fun/bounty/predicted-stocks-week-01)
 
 A live US equities paper-trading bot for the make.fun
 `predicted-stocks-week-01` race on [predicted.gg](https://predicted.gg),
